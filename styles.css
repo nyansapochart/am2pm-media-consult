@@ -94,3 +94,11 @@
     max-width: 480px;
   }
 }
+/* Eyebrow decorative line */
+.eyebrow .eyebrow-line {
+  display: inline-block;
+  width: 140px;
+  height: 2px;
+  background-color: #e32636;
+  vertical-align: middle;
+}
