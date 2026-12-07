@@ -58,3 +58,39 @@
 .about-content h2 span {
   font-weight: 400;
 }
+/* AM 2 PM Homepage Professional Visual */
+.hero-art.hero-image-wrap {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+  min-width: 0;
+  min-height: 420px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  overflow: visible;
+}
+
+.hero-professional {
+  display: block;
+  width: 100%;
+  max-width: 620px;
+  height: auto;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+/* Mobile adjustments */
+@media (max-width: 680px) {
+  .hero-art.hero-image-wrap {
+    min-height: auto;
+    margin-top: 20px;
+  }
+
+  .hero-professional {
+    width: 100%;
+    max-width: 480px;
+  }
+}
