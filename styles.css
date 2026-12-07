@@ -35,3 +35,18 @@
     max-height: 55px;
   }
 }
+/* Homepage headline typography */
+.hero-copy h1 strong,
+.hero-copy h1 span {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.hero-copy h1 strong {
+  font-weight: 800;
+}
+
+.hero-copy h1 span {
+  font-weight: 400;
+  display: inline;
+}
