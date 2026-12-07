@@ -50,3 +50,11 @@
   font-weight: 400;
   display: inline;
 }
+/* About Us heading typography */
+.about-content h2 strong {
+  font-weight: 800;
+}
+
+.about-content h2 span {
+  font-weight: 400;
+}
