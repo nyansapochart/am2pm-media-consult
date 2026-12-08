@@ -1144,3 +1144,15 @@ button {
   }
 
 }
+/* Fine-tune hero image positioning */
+@media (min-width: 1001px) {
+  .hero-professional {
+    transform: translateX(-25px);
+  }
+}
+
+@media (min-width: 681px) and (max-width: 1000px) {
+  .hero-professional {
+    transform: translateX(-12px);
+  }
+}
